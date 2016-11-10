@@ -8,4 +8,4 @@
 
 3. Start mySQL server using `mysql.server start`. You can stop it later using `mysql.server stop`
 
-4. Set up database and load the schema. `rake db:create' and `rake db:schema:load`
+4. Set up database and load the schema. `rake db:create` and `rake db:schema:load`
