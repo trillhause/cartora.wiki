@@ -1,7 +1,7 @@
 # Welcome to the TravelTime wiki!
 
 ## API Documentation
-[Users]https://github.com/millingab/traveltime-s/wiki/Users()
+[Users](https://github.com/millingab/traveltime-s/wiki/Users)
 
 ## Setup Guide
 
