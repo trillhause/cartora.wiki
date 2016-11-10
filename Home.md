@@ -9,3 +9,5 @@
 3. Start mySQL server using `mysql.server start`. You can stop it later using `mysql.server stop`
 
 4. Set up database and load the schema. `rake db:create` and `rake db:schema:load`
+
+5. Run the server using `rails server -b lvh.me`. Visit `api.lvh.me:3000` for testing
