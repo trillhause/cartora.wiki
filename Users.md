@@ -25,7 +25,7 @@ users {
 ```
 
 ### POST `/users`
-Request headers: `{"Content-Type":"application/json"}`
+Request headers: `{"Content-Type":"application/json"}`  
 Request Body:
 ```
 users {
@@ -38,7 +38,7 @@ Response code: 201
 Response body: `{}`  
 
 ### PUT `/users/:id`
-Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`
+Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body: 
 ```
 users {
