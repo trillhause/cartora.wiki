@@ -10,7 +10,8 @@ users {
   auth_token: string
 }
 ```
-### GET `api.traveltime.com/users/:id`
+### GET `/users/:id`
+Request headers: None
 Response code: 200
 Response body:
 ```
@@ -22,11 +23,13 @@ users {
 }
 ```
 
-### POST `api.traveltime.com/users`
+### POST `/users`
+Request headers: `{"Content-Type":"application/json"}`
 Response code: 201
 Response body: `{}`
 
-### PUT `api.traveltime.com/users/:id`
+### PUT `/users/:id`
+Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
 Response code: 200
 Response body:
 ```
@@ -38,6 +41,7 @@ users {
 }
 ```
 
-### DELETE `api.traveltime.com/users/:id`
+### DELETE `/users/:id`
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
 Response code: 204
 Response body: `{}`
