@@ -11,9 +11,9 @@ users {
 }
 ```
 ### GET `/users/:id`
-Request headers: None
-Response code: 200
-Response body:
+Request headers: None  
+Response code: 200  
+Response body:  
 ```
 users {
   id: int
@@ -24,14 +24,14 @@ users {
 ```
 
 ### POST `/users`
-Request headers: `{"Content-Type":"application/json"}`
-Response code: 201
-Response body: `{}`
+Request headers: `{"Content-Type":"application/json"}`  
+Response code: 201  
+Response body: `{}`  
 
 ### PUT `/users/:id`
-Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
-Response code: 200
-Response body:
+Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Response code: 200  
+Response body:  
 ```
 users {
   id: int
@@ -42,6 +42,6 @@ users {
 ```
 
 ### DELETE `/users/:id`
-Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
-Response code: 204
-Response body: `{}`
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Response code: 204  
+Response body: `{}`  
