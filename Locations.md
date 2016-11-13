@@ -18,7 +18,7 @@ Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<au
 Response code: 200  
 Response body:
 ```
-locations {
+locations: {
   lat: string,
   lon: string
 }
@@ -30,7 +30,7 @@ Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<au
 Response code: 200  
 Response body:
 ```
-locations {
+locations: {
   lat: string,
   lon: string
 }
@@ -40,7 +40,7 @@ locations {
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
 ```
-locations {
+locations: {
   lat: string,
   lon: string
 }
@@ -53,7 +53,7 @@ Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.
 Request Body:  
 ```
 event_ids: [ { int } ]
-locations {
+locations: {
   lat: string,
   lon: string
 }
