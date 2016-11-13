@@ -52,7 +52,6 @@ Response body: `{}`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
-event_ids: [ { int } ]
 locations: {
   lat: string,
   lon: string
