@@ -1,5 +1,5 @@
-# Location 
-Location model has polymorphic association with user and events tables, which means it can either belong to an user or an event. This model is dependant on its owner model, and will be destroyed along with its owner.
+# Locations
+Locations model has polymorphic association with user and events tables, which means it can either belong to an user or an event. This model is dependant on its owner model, and will be destroyed along with its owner.
 
 Actions like `POST`,`PUT` and `DELETE` for event locations are handled in the event's endpoint. For user locations, client will be responsible for making a `POST`as soon as the location services are enabled. A `PUT` request to an user's location will respond with locations of all the users from all the events .
 ```
