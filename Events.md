@@ -6,7 +6,8 @@ Despite the many to many relationship, the events model still depends on the use
 events {
   id: int
   name: string
-  time: date-time
+  start_time: date-time
+  end_time: date-time
   organiser_id: int
 }
 ```
@@ -38,7 +39,8 @@ events [
   {
     id: int,
     name: string,
-    time: date-time,
+    start_time: date-time,
+    end_time: date-time,
     location: { lat: string, lon: string }
   }
 ]
@@ -50,7 +52,8 @@ Request Body:
 ```
 events {
   name: string,
-  time: date-time,
+  start_time: date-time,
+  end_time: date-time,
   location: { lat: string, lon: string }
 }
 ```
@@ -63,7 +66,8 @@ Request Body:
 ```
 events {
   name: string,
-  time: date-time,
+  start_time: date-time,
+  end_time: date-time,
   location: { lat: string, lon: string }
 }
 ```  
@@ -73,7 +77,8 @@ Response body:
 events {
   id: int,
   name: string,
-  time: date-time,
+  start_time: date-time,
+  end_time: date-time,
   location: { lat: string, lon: string }
 }
 ```
