@@ -1,7 +1,7 @@
 # Events
-Events and users model have a many to many relationship. This is achieved `has_many: through:` relationship offered by rails active record api.
+Events and users model have a many to many relationship. This is achieved by `has_many: through:` Rails `ActiveRecord` relationship.
 
-Despite the many to many relationship, the events model still depends on the users model for queries. Each event belongs to a organiser and actions like create, update and destroy on an event can only be performed by an authorized organiser.
+Despite the many to many relationship, the events model still depends on the users model for queries. Each event belongs to a organiser and the actions: `POST`, `PUT` and `DELETE` on an event can only be performed by an authorized organiser.
 ```
 events {
   id: int
