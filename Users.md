@@ -1,4 +1,5 @@
 # Users
+## Model
 ```
 users {
   id: int
