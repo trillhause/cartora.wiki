@@ -2,6 +2,7 @@
 
 ## API Documentation
 [Users](https://github.com/millingab/traveltime-s/wiki/Users)
+[Events](https://github.com/millingab/traveltime-s/wiki/Events)
 
 ## Setup Guide
 
