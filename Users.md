@@ -10,7 +10,6 @@ users {
   auth_token: string
 }
 ```
-___
 ### GET `/users/:id`
 Request headers: None  
 Response code: 200  
