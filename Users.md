@@ -5,8 +5,9 @@ Each user contains a uniquely generated auth_token that can be used to make requ
 ```
 users {
   id: int
-  name: string                              #Not Available yet
-  photo: IMAGE                              #Not Available yet
+  first_name: string
+  last_name: string
+  photo: IMAGE
   email: string
   password: string<encrypted>
   password_confirmation: string<encrypted>
@@ -39,7 +40,8 @@ Response body:
 ```
 users {
   id: int,
-  name: string,
+  first_name: string,
+  last_name: string,
   photo: IMAGE,
   email: string,
   auth_token: string
@@ -64,7 +66,10 @@ Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.
 Request Body: 
 ```
 users {
-  email: string
+  email: string,
+  first_name: string,
+  last_name: string,
+  photo: IMAGE
 }
 ```  
 Response code: 200  
@@ -72,7 +77,8 @@ Response body:
 ```
 users {
   id: int,
-  name: string,
+  first_name: string,
+  last_name: string,
   photo: IMAGE,
   email: string,
   auth_token: string
