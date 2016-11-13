@@ -62,7 +62,7 @@ Response code: 200
 Response body:  
 ```
 [
-  event_id: int
+  event_id: int,
   users: [
     {
       id: int,
