@@ -14,25 +14,6 @@ users {
   auth_token: string
 }
 ```
-### POST `/sessions`
-Request headers: `{"Content-Type":"application/json"}`  
-Request body:  
-```
-{
-  email: string,
-  password: string
-}
-```
-Response code: 201  
-Response body: `{}`  
-
-
-### DELETE `/sessions/:id`  
-Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
-Request body: `{ id: <auth_token> }`  
-Response code: 204  
-Response body: `{}`  
-
 ### GET `/users/:id`
 Request headers: None  
 Response code: 200  
@@ -87,5 +68,24 @@ users {
 
 ### DELETE `/users/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Response code: 204  
+Response body: `{}`  
+___
+
+### POST `/sessions`
+Request headers: `{"Content-Type":"application/json"}`  
+Request body:  
+```
+{
+  email: string,
+  password: string
+}
+```
+Response code: 201  
+Response body: `{}`  
+
+### DELETE `/sessions/:id`  
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Request body: `{ id: <auth_token> }`  
 Response code: 204  
 Response body: `{}`  
