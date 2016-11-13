@@ -80,7 +80,7 @@ ___
 Request headers: `{"Content-Type":"application/json"}`  
 Request body:  
 ```
-{
+sessions: {
   email: string,
   password: string
 }
