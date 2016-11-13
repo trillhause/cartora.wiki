@@ -20,7 +20,8 @@ Response body:
 events: {...},
 users: [
   {
-    name: string,    
+    first_name: string,
+    last_name: string,    
     photo: IMAGE,
     location: { lat: string, lon: string }
   }
