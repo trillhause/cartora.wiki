@@ -50,6 +50,7 @@ Request Body:
 events {
   name: string,
   time: date-time,
+  location: { lat: string, lon: string }
 }
 ```
 Response code: 201  
@@ -61,7 +62,8 @@ Request Body:
 ```
 events {
   name: string,
-  time: date-time
+  time: date-time,
+  location: { lat: string, lon: string }
 }
 ```  
 Response code: 200  
@@ -70,7 +72,8 @@ Response body:
 events {
   id: int,
   name: string,
-  time: date-time
+  time: date-time,
+  location: { lat: string, lon: string }
 }
 ```
 
