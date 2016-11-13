@@ -14,7 +14,8 @@ locations {
 ___
 
 ### GET `events/:id/locations`
->Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+>Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
+ 
 Response code: 200  
 Response body:
 ```
