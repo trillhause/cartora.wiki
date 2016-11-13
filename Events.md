@@ -10,6 +10,7 @@ events {
   organiser_id: int
 }
 ```
+___
 
 ### GET `events/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
@@ -24,6 +25,7 @@ users: [
   }
 ]
 ```
+___
 
 ### GET `/users/:id/events`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
