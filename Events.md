@@ -21,7 +21,8 @@ events: {...},
 users: [
   {
     name: string,    
-    photo: IMAGE
+    photo: IMAGE,
+    location: { lat: string, lon: string }
   }
 ]
 ```
@@ -37,6 +38,7 @@ events [
     id: int,
     name: string,
     time: date-time,
+    location: { lat: string, lon: string }
   }
 ]
 ```
