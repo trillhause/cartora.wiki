@@ -36,11 +36,11 @@ Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.
 Request Body:
 ```
 users {
-  *first_name: string,
-  *last_name: string,
-  *email: string,
-  *password: string,
-  *password_confirmation: string
+  first_name: string,
+  last_name: string,
+  email: string,
+  password: string,
+  password_confirmation: string
 }
 ```
 Response code: 201  
