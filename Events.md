@@ -1,14 +1,18 @@
 # Events
-Events and users model have a many to many relationship. This is achieved by `has_many: through:` Rails `ActiveRecord` relationship.
+Events and users model have two types of relations between them.
+ - Host <-> Events: A one-to-many relation through `has_many` and `belongs_to` association
+ - Participants <-> Participates: A many-to-many relation through `has_many: through:` association
 
-Despite the many to many relationship, the events model still depends on the users model for queries. Each event belongs to a organiser and the actions: `POST`, `PUT` and `DELETE` on an event can only be performed by an authorized organiser.
+The one-to-many relationship accounts for the ownership of the event. Each event belongs to a host and the actions: `POST`, `PUT` and `DELETE` on an event can only be performed by an authorized host.
+
+The many-to-many relationship between users and events provides with list of users participating in an event, and list of events user participates in.
 ```
 events {
   id: int
   name: string
   start_time: date-time
   end_time: date-time
-  organiser_id: int
+  host_id: int
 }
 ```
 ___
