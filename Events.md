@@ -5,7 +5,7 @@ Events and users model have two types of relations between them.
 
 The one-to-many relationship accounts for the ownership of the event. Each event belongs to a host and the actions: `POST`, `PUT` and `DELETE` on an event can only be performed by an authorized host.
 
-The many-to-many relationship between users and events provides with list of users participating in an event, and list of events user participates in.
+The many-to-many relationship between users and events is responsible for querying list of users participating in an event, and list of events user participates in.
 ```
 events {
   id: int
@@ -50,6 +50,55 @@ events [
 ]
 ```
 
+### GET `/users/:id/events/attend`
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Response code: 200  
+Response body:
+```
+events [
+  {
+    id: int,
+    name: string,
+    start_time: date-time,
+    end_time: date-time,
+    location: { lat: string, lon: string }
+  }
+]
+```
+
+### GET `/users/:id/events/invite`
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Response code: 200  
+Response body:
+```
+events [
+  {
+    id: int,
+    name: string,
+    start_time: date-time,
+    end_time: date-time,
+    location: { lat: string, lon: string }
+  }
+]
+```
+
+### GET `/users/:id/events/host`
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Response code: 200  
+Response body:
+```
+events [
+  {
+    id: int,
+    name: string,
+    start_time: date-time,
+    end_time: date-time,
+    location: { lat: string, lon: string }
+  }
+]
+```
+___
+
 ### POST `/users/:id/events`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
@@ -58,7 +107,8 @@ events {
   name: string,
   start_time: date-time,
   end_time: date-time,
-  location: { lat: string, lon: string }
+  location: { lat: string, lon: string },
+  participants: [ { id: int } ]
 }
 ```
 Response code: 201  
@@ -73,6 +123,7 @@ events {
   start_time: date-time,
   end_time: date-time,
   location: { lat: string, lon: string }
+  participants: [ { id: int } ]
 }
 ```  
 Response code: 200  
@@ -84,6 +135,7 @@ events {
   start_time: date-time,
   end_time: date-time,
   location: { lat: string, lon: string }
+  participants: [ { ... } ]
 }
 ```
 
