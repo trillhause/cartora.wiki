@@ -1,7 +1,7 @@
 # Events
 Events and users model have two types of relations between them.
- - Host <-> Events: A one-to-many relation through `has_many` and `belongs_to` association
- - Participants <-> Participates: A many-to-many relation through `has_many: through:` association
+ - Host - Events: A one-to-many relation through `has_many` and `belongs_to` association
+ - Participants - Participates: A many-to-many relation through `has_many: through:` association
 
 The one-to-many relationship accounts for the ownership of the event. Each event belongs to a host and the actions: `POST`, `PUT` and `DELETE` on an event can only be performed by an authorized host.
 
