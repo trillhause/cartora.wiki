@@ -22,15 +22,22 @@ Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<au
 Response code: 200  
 Response body:
 ```
-events: {...},
-users: [
-  {
+events: {
+  id: int
+  name: string
+  start_time: date-time
+  end_time: date-time
+  host: {
     first_name: string,
     last_name: string,    
     photo: IMAGE,
     location: { lat: string, lon: string }
   }
-]
+},
+users: {
+  attends: [ { ... } ],
+  invites: [ { ... } ]
+}
 ```
 ___
 
