@@ -50,7 +50,7 @@ events [
 ]
 ```
 
-### GET `/users/:id/events/attend`
+### GET `/users/:id/events/attends`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
 Response body:
@@ -66,7 +66,7 @@ events [
 ]
 ```
 
-### GET `/users/:id/events/invite`
+### GET `/users/:id/events/invites`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
 Response body:
@@ -82,7 +82,7 @@ events [
 ]
 ```
 
-### GET `/users/:id/events/host`
+### GET `/users/:id/events/hosts`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
 Response body:
