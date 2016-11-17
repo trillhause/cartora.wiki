@@ -86,7 +86,7 @@ sessions: {
 }
 ```
 Response code: 201  
-Response body: `{}`  
+Response body: `{auth_token:string}`  
 
 ### DELETE `/sessions/:id`  
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
