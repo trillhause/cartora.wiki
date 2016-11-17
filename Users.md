@@ -32,7 +32,7 @@ users {
 ```
 
 ### POST `/users`
-Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1"}`  
+Request headers: `{"Content-Type: application/json", "Accept: application/vnd.traveltime.v1"}`  
 Request Body:
 ```
 users {
