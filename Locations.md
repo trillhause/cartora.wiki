@@ -49,7 +49,7 @@ locations: {
 Response code: 201  
 Response body: `{}`  
 
-### PUT `/users/:id/locations/:id`
+### PUT `/users/:id/locations/`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
