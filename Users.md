@@ -44,7 +44,7 @@ users {
 }
 ```
 Response code: 201  
-Response body: `{}`  
+Response body: `{auth_token: string}`  
 
 ### PUT `/users/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
