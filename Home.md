@@ -29,4 +29,4 @@ Sequel Pro is a good way to visualize database at development level. Cartora use
 
 3. Use the following configuration 
 
-![Sequel Pro config](https://cloud.githubusercontent.com/assets/7663087/20861588/d5d8a3c8-b961-11e6-8b43-99818c311555.png)
+![Sequel Pro config](https://cloud.githubusercontent.com/assets/7663087/20861606/20af85b0-b962-11e6-8261-61bec19d953f.png)
