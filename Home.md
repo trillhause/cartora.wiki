@@ -25,4 +25,8 @@ Sequel Pro is a good way to visualize database at development level. Cartora use
 
 1. Download [Sequel Pro](https://sequelpro.com/download)
 
-2. Use the following configuration ![Sequel Pro config](https://cloud.githubusercontent.com/assets/7663087/20861588/d5d8a3c8-b961-11e6-8b43-99818c311555.png)
+2. Make sure mySQL server is running
+
+3. Use the following configuration 
+
+![Sequel Pro config](https://cloud.githubusercontent.com/assets/7663087/20861588/d5d8a3c8-b961-11e6-8b43-99818c311555.png)
