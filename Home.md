@@ -1,4 +1,4 @@
-# Welcome to the TravelTime wiki!
+# Welcome to the Cartora wiki!
 
 ## API Documentation
 [Users](https://github.com/millingab/traveltime-s/wiki/Users)  
@@ -6,6 +6,8 @@
 [Locations](https://github.com/millingab/traveltime-s/wiki/Locations)
 
 ## Setup Guide
+
+### Project setup
 
 1. Clone the repository using either `git clone https://github.com/millingab/traveltime-s.git` or `git clone git@github.com:millingab/traveltime-s.git` if you are using SSH
 
@@ -16,3 +18,11 @@
 4. Set up database and load the schema. `rake db:create` and `rake db:schema:load`
 
 5. Run the server using `rails server -b lvh.me`. Visit `api.lvh.me:3000` for testing
+
+### Sequel Pro setup
+
+Sequel Pro is a good way to visualize database at development level. Cartora uses mySQL for development purposes
+
+1. Download [Sequel Pro](https://sequelpro.com/download)
+
+2. Use the following configuration ![Sequel Pro config](https://cloud.githubusercontent.com/assets/7663087/20861588/d5d8a3c8-b961-11e6-8b43-99818c311555.png)
