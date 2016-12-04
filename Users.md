@@ -25,9 +25,7 @@ users {
   id: int,
   first_name: string,
   last_name: string,
-  photo: IMAGE,
-  email: string,
-  auth_token: string
+  photo: IMAGE
 }
 ```
 
