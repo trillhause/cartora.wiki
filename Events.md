@@ -27,6 +27,10 @@ ___
   name: string,
   start_time: date-time,
   end_time: date-time,
+  location: {
+    lat: string,
+    lon: string
+  },
   host: {
     id: int
     first_name: string,
