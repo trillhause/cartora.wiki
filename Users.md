@@ -21,7 +21,7 @@ Request headers: None
 Response code: 200  
 Response body:  
 ```
-users {
+{
   id: int,
   first_name: string,
   last_name: string,
@@ -33,7 +33,7 @@ users {
 Request headers: `{"Content-Type: application/json", "Accept: application/vnd.traveltime.v1"}`  
 Request Body:
 ```
-users {
+users: {
   first_name: string,
   last_name: string,
   email: string,
@@ -42,7 +42,17 @@ users {
 }
 ```
 Response code: 201  
-Response body: `{auth_token: string}`  
+Response body: 
+```
+{
+  id: int,
+  first_name: string,
+  last_name: string,
+  photo: IMAGE,
+  email: string,
+  auth_token: string,
+}
+```  
 
 ### PUT `/users/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
