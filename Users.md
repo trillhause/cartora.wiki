@@ -43,7 +43,7 @@ ___
 ```
 ___
 
-## Request
+## Requests
 
 ### GET `/users/:id`
 Request headers: None  
