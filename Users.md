@@ -16,6 +16,31 @@ users {
 ```
 ___
 
+## Response Serializers
+
+### UserPublicSerializer
+```
+{
+  id: int,
+  first_name: string,
+  last_name: string,
+  photo: IMAGE
+}
+```
+
+### UserSerializer
+```
+{
+  id: int,
+  first_name: string,
+  last_name: string,
+  photo: IMAGE,
+  email: string,
+  auth_token: string,
+}
+```
+___
+
 ### GET `/users/:id`
 Request headers: None  
 Response code: 200  
