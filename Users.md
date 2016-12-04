@@ -36,7 +36,7 @@ ___
   last_name: string,
   photo: IMAGE,
   email: string,
-  auth_token: string,
+  auth_token: string
 }
 ```
 ___
