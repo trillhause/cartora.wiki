@@ -10,11 +10,29 @@ The many-to-many relationship between users and events is responsible for queryi
 events {
   id: int
   name: string
+  host_id: int
   start_time: date-time
   end_time: date-time
-  host_id: int
 }
 ```
+
+___
+
+## Response Types
+
+### EventSerializer
+{
+  id: int
+  name: string
+  start_time: date-time
+  end_time: date-time
+  host: {
+    id: int
+    first_name: string,
+    last_name: string,    
+    photo: IMAGE,
+  }
+}
 ___
 
 ### GET `events/:id`
@@ -22,16 +40,16 @@ Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<au
 Response code: 200  
 Response body:
 ```
-events: {
+events {
   id: int
   name: string
   start_time: date-time
   end_time: date-time
   host: {
+    id: int
     first_name: string,
     last_name: string,    
     photo: IMAGE,
-    location: { lat: string, lon: string }
   }
 },
 users: {
@@ -119,7 +137,21 @@ events {
 }
 ```
 Response code: 201  
-Response body: `{}`  
+Response body: 
+```
+{
+  id: int
+  name: string
+  start_time: date-time
+  end_time: date-time
+  host: {
+    id: int
+    first_name: string,
+    last_name: string,    
+    photo: IMAGE,
+  }
+}
+```  
 
 ### PUT `/users/:id/events/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
