@@ -26,14 +26,15 @@ ___
   id: int,
   first_name: string,
   last_name: string,
-  photo: IMAGE
+  photo: IMAGE, 
+  email: string
 }
 ```
 
 ### Location
 ```
 {
-  lat: string
+  lat: string,
   lon: string
 }
 ```
