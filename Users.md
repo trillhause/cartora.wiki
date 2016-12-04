@@ -16,9 +16,9 @@ users {
 ```
 ___
 
-## Response Serializers
+## Response Types
 
-### UserPublicSerializer
+### UserPublic
 ```
 {
   id: int,
@@ -28,7 +28,7 @@ ___
 }
 ```
 
-### UserSerializer
+### User
 ```
 {
   id: int,
@@ -44,7 +44,7 @@ ___
 ### GET `/users/:id`
 Request headers: None  
 Response code: 200  
-Response body: `UserPublicSerializer`
+Response body: `UserPublic`
 
 ### POST `/users`
 Request headers: `{"Content-Type: application/json", "Accept: application/vnd.traveltime.v1"}`  
@@ -59,7 +59,7 @@ users: {
 }
 ```
 Response code: 201  
-Response body: `UserSerializer`
+Response body: `User`
 
 ### PUT `/users/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
@@ -73,7 +73,7 @@ users {
 }
 ```  
 Response code: 200  
-Response body:  `UserSerializer`
+Response body:  `User`
 
 ### DELETE `/users/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
@@ -91,7 +91,7 @@ sessions: {
 }
 ```
 Response code: 201  
-Response body: `UserSerializer`  
+Response body: `User`  
 
 ### DELETE `/sessions/:id`  
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
