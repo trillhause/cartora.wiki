@@ -45,6 +45,16 @@ ___
   name: string,
   start_time: date-time,
   end_time: date-time,
+  location: Location
+}
+```
+### EventWithParticipants
+```
+{
+  id: int,
+  name: string,
+  start_time: date-time,
+  end_time: date-time,
   location: Location,
   host: UserPublic,
   participants: [ UserPublic ]
@@ -54,96 +64,34 @@ ___
 
 ## Requests
 
-### GET `events/:id`
+### GET `users/:user_id/events/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
-Response body:
-```
-events {
-  id: int
-  name: string
-  start_time: date-time
-  end_time: date-time
-  host: {
-    id: int
-    first_name: string,
-    last_name: string,    
-    photo: IMAGE,
-  }
-},
-users: {
-  attends: [ { ... } ],
-  invites: [ { ... } ]
-}
-```
+Response body: `EventWithParticipants`
 ___
 
-### GET `/users/:id/events`
+### GET `/users/:user_id/events`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
-Response body:
-```
-events [
-  {
-    id: int,
-    name: string,
-    start_time: date-time,
-    end_time: date-time,
-    location: { lat: string, lon: string }
-  }
-]
-```
+Response body: `[ Event ]` 
 
-### GET `/users/:id/events/attends`
+### GET `/users/:user_id/events/attends`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
-Response body:
-```
-events [
-  {
-    id: int,
-    name: string,
-    start_time: date-time,
-    end_time: date-time,
-    location: { lat: string, lon: string }
-  }
-]
-```
+Response body: `[ Event ]`
 
-### GET `/users/:id/events/invites`
+### GET `/users/:user_id/events/invites`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
-Response body:
-```
-events [
-  {
-    id: int,
-    name: string,
-    start_time: date-time,
-    end_time: date-time,
-    location: { lat: string, lon: string }
-  }
-]
-```
+Response body: `[ Event ]`
 
-### GET `/users/:id/events/hosts`
+### GET `/users/:user_id/events/hosts`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
-Response body:
-```
-events [
-  {
-    id: int,
-    name: string,
-    start_time: date-time,
-    end_time: date-time,
-    location: { lat: string, lon: string }
-  }
-]
-```
+Response body: `[ Event ]`
 ___
 
-### POST `/users/:id/events`
+### POST `/users/:user_id/events`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
 ```
@@ -156,9 +104,9 @@ events {
 }
 ```
 Response code: 201  
-Response body: EventSerializer  
+Response body: `EventWithParticipants`  
 
-### PUT `/users/:id/events/:id`
+### PUT `/users/:user_id/events/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
@@ -171,19 +119,9 @@ events {
 }
 ```  
 Response code: 200  
-Response body:  
-```
-events {
-  id: int,
-  name: string,
-  start_time: date-time,
-  end_time: date-time,
-  location: { lat: string, lon: string }
-  participants: [ { ... } ]
-}
-```
+Response body: `EventWithParticipants`
 
-### DELETE `/users/:id/events/:id`
+### DELETE `/users/:user_id/events/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 204  
 Response body: `{}`  
