@@ -43,8 +43,6 @@ ___
 ```
 ___
 
-## Requests
-
 ### GET `/users/:id`
 Request headers: None  
 Response code: 200  
