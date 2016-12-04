@@ -20,8 +20,6 @@ ___
 
 ## Response Types
 
-Some of the most common types of responses for users resources.
-
 ### UserPublic
 ```
 {
@@ -44,6 +42,8 @@ Some of the most common types of responses for users resources.
 }
 ```
 ___
+
+## Request
 
 ### GET `/users/:id`
 Request headers: None  
