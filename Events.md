@@ -21,11 +21,12 @@ ___
 ## Response Types
 
 ### EventSerializer
+```
 {
-  id: int
-  name: string
-  start_time: date-time
-  end_time: date-time
+  id: int,
+  name: string,
+  start_time: date-time,
+  end_time: date-time,
   host: {
     id: int
     first_name: string,
@@ -33,6 +34,7 @@ ___
     photo: IMAGE,
   }
 }
+```
 ___
 
 ### GET `events/:id`
