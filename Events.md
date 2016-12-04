@@ -20,7 +20,24 @@ ___
 
 ## Response Types
 
-### EventSerializer
+### UserPublic
+```
+{
+  id: int,
+  first_name: string,
+  last_name: string,
+  photo: IMAGE
+}
+```
+
+### Location
+```
+{
+  lat: string
+  lon: string
+}
+```
+### Event
 ```
 {
   id: int,
