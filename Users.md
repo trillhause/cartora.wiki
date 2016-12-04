@@ -44,15 +44,7 @@ ___
 ### GET `/users/:id`
 Request headers: None  
 Response code: 200  
-Response body:  
-```
-{
-  id: int,
-  first_name: string,
-  last_name: string,
-  photo: IMAGE
-}
-```
+Response body: `UserPublicSerializer`
 
 ### POST `/users`
 Request headers: `{"Content-Type: application/json", "Accept: application/vnd.traveltime.v1"}`  
@@ -67,17 +59,7 @@ users: {
 }
 ```
 Response code: 201  
-Response body: 
-```
-{
-  id: int,
-  first_name: string,
-  last_name: string,
-  photo: IMAGE,
-  email: string,
-  auth_token: string,
-}
-```  
+Response body: `UserSerializer`
 
 ### PUT `/users/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
@@ -91,17 +73,7 @@ users {
 }
 ```  
 Response code: 200  
-Response body:  
-```
-users {
-  id: int,
-  first_name: string,
-  last_name: string,
-  photo: IMAGE,
-  email: string,
-  auth_token: string
-}
-```
+Response body:  `UserSerializer`
 
 ### DELETE `/users/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
@@ -119,7 +91,7 @@ sessions: {
 }
 ```
 Response code: 201  
-Response body: `{auth_token:string}`  
+Response body: `UserSerializer`  
 
 ### DELETE `/sessions/:id`  
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
