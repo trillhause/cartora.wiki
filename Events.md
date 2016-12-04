@@ -37,6 +37,8 @@ ___
 ```
 ___
 
+## Requests
+
 ### GET `events/:id`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
@@ -139,21 +141,7 @@ events {
 }
 ```
 Response code: 201  
-Response body: 
-```
-{
-  id: int
-  name: string
-  start_time: date-time
-  end_time: date-time
-  host: {
-    id: int
-    first_name: string,
-    last_name: string,    
-    photo: IMAGE,
-  }
-}
-```  
+Response body: EventSerializer  
 
 ### PUT `/users/:id/events/:id`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
