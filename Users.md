@@ -20,6 +20,8 @@ ___
 
 ## Response Types
 
+Some of the most common types of responses for users resources.
+
 ### UserPublic
 ```
 {
