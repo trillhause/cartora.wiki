@@ -1,5 +1,5 @@
 #Participation
-This model store records for every single event assignment 
+This model store records for event-user assignments 
 ```
 participation {
   id: int
