@@ -1,14 +1,14 @@
 # Users
 Users model is generated using the devise gem. Devise provides flexible authentication for our user model. More info can be found [here](https://github.com/plataformatec/devise).
 
-Each user contains a uniquely generated auth_token that can be used to make requests to the api. The token is automatically generated when the user is first created and gets updated with session. The client should automatically update sessions for the user every 2 months for security measures.
+Each user contains a uniquely generated auth_token that can be used to make requests to the API. The token is automatically generated when the user is first created and gets updated with each session. The client should automatically update sessions for the user every 2 months for security measures.
 
 ```
 users {
   id: int
   first_name: string
   last_name: string
-  photo: IMAGE
+  photo: url
   email: string
   password: string<encrypted>
   password_confirmation: string<encrypted>
@@ -25,7 +25,7 @@ ___
   id: int,
   first_name: string,
   last_name: string,
-  photo: IMAGE
+  photo: url
 }
 ```
 
@@ -35,7 +35,7 @@ ___
   id: int,
   first_name: string,
   last_name: string,
-  photo: IMAGE,
+  photo: url,
   email: string,
   auth_token: string
 }
@@ -70,7 +70,7 @@ Request Body:
   email: string,
   first_name: string,
   last_name: string,
-  photo: IMAGE
+  photo: url
 }
 ```  
 Response code: 200  
