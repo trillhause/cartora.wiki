@@ -5,8 +5,8 @@ Actions like `POST`,`PUT` and `DELETE` for event locations are handled in the ev
 ```
 locations {
   id: int,
-  lat: string,
-  lon: string,
+  lat: long,
+  lon: long,
   area_id: int,
   area_type: string
 }
@@ -20,8 +20,8 @@ Response code: 200
 Response body:
 ```
 locations: {
-  lat: string,
-  lon: string
+  lat: long,
+  lon: long
 }
 ```
 ___
@@ -32,8 +32,8 @@ Response code: 200
 Response body:
 ```
 locations: {
-  lat: string,
-  lon: string
+  lat: long,
+  lon: long
 }
 ```
 
@@ -42,8 +42,8 @@ Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.
 Request Body:
 ```
 locations: {
-  lat: string,
-  lon: string
+  lat: long,
+  lon: long
 }
 ```
 Response code: 201  
@@ -54,8 +54,8 @@ Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.
 Request Body:  
 ```
 locations: {
-  lat: string,
-  lon: string
+  lat: long,
+  lon: long
 }
 ```  
 Response code: 200  
@@ -66,7 +66,7 @@ Response body:
   users: [
     {
       id: int,
-      locations: { lat: string, lon: string }
+      locations: { lat: long, lon: long }
     }
   ]
 ]
