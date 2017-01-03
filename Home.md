@@ -28,6 +28,6 @@ Sequel Pro is a good way to visualize database at development level. Cartora use
 2. Make sure mySQL server is running
 
 3. Use the following configuration 
-`tmp/mysql.sock`
+`/tmp/mysql.sock`
 
 ![Sequel Pro config](https://cloud.githubusercontent.com/assets/7663087/20861606/20af85b0-b962-11e6-8261-61bec19d953f.png)
