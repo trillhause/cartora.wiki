@@ -5,7 +5,7 @@ Events and users model have two types of relations between them.
 
 The one-to-many relationship accounts for the ownership of the event. Each event belongs to a host and the actions: `POST`, `PUT` and `DELETE` on an event can only be performed by an authorized host.
 
-The many-to-many relationship between users and events is responsible for querying list of users participating in an event, and list of events user participates in.
+The many-to-many relationship between users and events is responsible for querying the list of users participating in an event, and a list of events user participates in.
 ```
 events {
   id: int
