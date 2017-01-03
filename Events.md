@@ -95,7 +95,7 @@ ___
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
 ```
-events {
+{
   name: string,
   start_time: date-time,
   end_time: date-time,
@@ -110,7 +110,7 @@ Response body: `EventWithParticipants`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
-events {
+{
   name: string,
   start_time: date-time,
   end_time: date-time,
