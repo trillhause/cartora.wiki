@@ -11,8 +11,8 @@ events {
   id: int
   name: string
   host_id: int
-  start_time: date-time
-  end_time: date-time
+  start_time: unix-time
+  end_time: unix-time
 }
 ```
 
@@ -34,8 +34,8 @@ ___
 ### Location
 ```
 {
-  lat: string,
-  lon: string
+  lat: long,
+  lon: long
 }
 ```
 ### Event
@@ -53,8 +53,8 @@ ___
 {
   id: int,
   name: string,
-  start_time: date-time,
-  end_time: date-time,
+  start_time: unix-time,
+  end_time: unix-time,
   location: Location,
   host: UserPublic,
   participants: [ UserPublic ]
@@ -97,9 +97,9 @@ Request Body:
 ```
 {
   name: string,
-  start_time: date-time,
-  end_time: date-time,
-  location: { lat: string, lon: string },
+  start_time: unix-time,
+  end_time: unix-time,
+  location: { lat: long, lon: long },
   participants: [ { id: int } ]
 }
 ```
@@ -112,9 +112,9 @@ Request Body:
 ```
 {
   name: string,
-  start_time: date-time,
-  end_time: date-time,
-  location: { lat: string, lon: string }
+  start_time: unix-time,
+  end_time: unix-time,
+  location: { lat: long, lon: long }
   participants: [ { id: int } ]
 }
 ```  
