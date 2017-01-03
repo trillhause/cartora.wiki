@@ -51,7 +51,7 @@ Response body: `UserPublic`
 Request headers: `{"Content-Type: application/json", "Accept: application/vnd.traveltime.v1"}`  
 Request Body:
 ```
-users: {
+{
   first_name: string,
   last_name: string,
   email: string,
@@ -66,7 +66,7 @@ Response body: `User`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body: 
 ```
-users {
+{
   email: string,
   first_name: string,
   last_name: string,
@@ -86,7 +86,7 @@ ___
 Request headers: `{"Content-Type":"application/json"}`  
 Request body:  
 ```
-sessions: {
+{
   email: string,
   password: string
 }
