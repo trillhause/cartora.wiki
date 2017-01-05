@@ -34,8 +34,8 @@ ___
 ### Location
 ```
 {
-  lat: long,
-  lon: long
+  lat: decimal,
+  lon: decimal
 }
 ```
 ### Event
@@ -99,7 +99,7 @@ Request Body:
   name: string,
   start_time: unix-time,
   end_time: unix-time,
-  location: { lat: long, lon: long },
+  location: { lat: decimal, lon: decimal },
   participants: [ { id: int } ]
 }
 ```
@@ -114,7 +114,7 @@ Request Body:
   name: string,
   start_time: unix-time,
   end_time: unix-time,
-  location: { lat: long, lon: long }
+  location: { lat: decimal, lon: decimal }
   participants: [ { id: int } ]
 }
 ```  
