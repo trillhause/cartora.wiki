@@ -26,7 +26,7 @@ ___
   id: int,
   first_name: string,
   last_name: string,
-  photo: IMAGE, 
+  photo: string, 
   email: string
 }
 ```
