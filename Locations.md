@@ -13,7 +13,7 @@ locations {
 ```
 ___
 
-### GET `events/:id/locations`
+### GET `events/:event_id/location`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
  
 Response code: 200  
@@ -24,9 +24,23 @@ locations: {
   lng: decimal
 }
 ```
+
+### GET `events/:event_id/users/locations`
+Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
+ 
+Response code: 200  
+Response body:
+```
+[
+    {
+      id: int,
+      locations: { lat: decimal, lng: decimal }
+    },
+]
+```
 ___
 
-### GET `/users/:id/locations`
+### GET `/users/:user_id/locations`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
 Response body:
@@ -37,7 +51,7 @@ locations: {
 }
 ```
 
-### POST `/users/:id/locations`
+### POST `/users/:user_id/locations`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
 ```
@@ -47,9 +61,33 @@ Request Body:
 }
 ```
 Response code: 201  
-Response body: `{}`  
+Response body: 
+```
+{
+  lat: decimal,
+  lng: decimal
+}
+``` 
 
-### PUT `/users/:id/locations`
+### PUT `/users/:user_id/locations`
+Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
+Request Body:  
+```
+{
+  lat: decimal,
+  lng: decimal
+}
+```  
+Response code: 200  
+Response body:  
+```
+{
+  lat: decimal,
+  lng: decimal
+}
+```
+
+### PUT `/users/:user_id/events/:event_id/location`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
@@ -65,7 +103,6 @@ Response body:
     {
       id: int,
       locations: { lat: decimal, lng: decimal }
-    }
-  ]
+    },
 ]
 ```
