@@ -41,7 +41,7 @@ locations: {
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
 ```
-locations: {
+{
   lat: decimal,
   lon: decimal
 }
@@ -53,7 +53,7 @@ Response body: `{}`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
-locations: {
+{
   lat: decimal,
   lon: decimal
 }
