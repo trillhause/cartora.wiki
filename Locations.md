@@ -63,7 +63,7 @@ Request Body:
 Response code: 201  
 Response body: 
 ```
-{
+locations: {
   lat: decimal,
   lng: decimal
 }
@@ -81,7 +81,7 @@ Request Body:
 Response code: 200  
 Response body:  
 ```
-{
+locations: {
   lat: decimal,
   lng: decimal
 }
