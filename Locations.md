@@ -6,7 +6,7 @@ Actions like `POST`,`PUT` and `DELETE` for event locations are handled in the ev
 locations {
   id: int,
   lat: decimal,
-  lon: decimal,
+  lng: decimal,
   area_id: int,
   area_type: string
 }
@@ -21,7 +21,7 @@ Response body:
 ```
 locations: {
   lat: decimal,
-  lon: decimal
+  lng: decimal
 }
 ```
 ___
@@ -33,7 +33,7 @@ Response body:
 ```
 locations: {
   lat: decimal,
-  lon: decimal
+  lng: decimal
 }
 ```
 
@@ -43,7 +43,7 @@ Request Body:
 ```
 {
   lat: decimal,
-  lon: decimal
+  lng: decimal
 }
 ```
 Response code: 201  
@@ -55,18 +55,16 @@ Request Body:
 ```
 {
   lat: decimal,
-  lon: decimal
+  lng: decimal
 }
 ```  
 Response code: 200  
 Response body:  
 ```
 [
-  event_id: int,
-  users: [
     {
       id: int,
-      locations: { lat: decimal, lon: decimal }
+      locations: { lat: decimal, lng: decimal }
     }
   ]
 ]
