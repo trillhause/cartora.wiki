@@ -69,7 +69,7 @@ locations: {
 }
 ``` 
 
-### PUT `/users/:user_id/locations`
+### PUT `/users/:user_id/location`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:  
 ```
