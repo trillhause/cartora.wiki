@@ -25,7 +25,7 @@ locations: {
 }
 ```
 
-### GET `events/:event_id/users/locations`
+### GET `events/:event_id/users/location`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}` 
  
 Response code: 200  
@@ -40,7 +40,7 @@ Response body:
 ```
 ___
 
-### GET `/users/:user_id/locations`
+### GET `/users/:user_id/location`
 Request headers: `{"Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Response code: 200  
 Response body:
@@ -51,7 +51,7 @@ locations: {
 }
 ```
 
-### POST `/users/:user_id/locations`
+### POST `/users/:user_id/location`
 Request headers: `{"Content-Type":"application/json", "Accept":"application/vnd.traveltime.v1", "Authorization":<auth_token>}`  
 Request Body:
 ```
