@@ -2,7 +2,7 @@
 
 Invite field is a text field. Clients use the native contacts API to suggest users when the host starts typing user's name to the events. Guests can also invite other guests based on the event preferences set by users. The client sends the emails of all the invited users using an endpoint. 
 
-## Users with 
+##Client
 
 Users can see all the invitations in the app and they can decide to accept or decline a request
 
