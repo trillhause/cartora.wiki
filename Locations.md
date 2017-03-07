@@ -34,7 +34,7 @@ Response body:
 [
     {
       id: int,
-      locations: { lat: decimal, lng: decimal }
+      location: { lat: decimal, lng: decimal }
     },
 ]
 ```
